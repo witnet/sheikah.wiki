@@ -2,8 +2,21 @@ Welcome to the sheikah wiki!
 
 ## Table of contents
 
+- [Issues](#issues) affecting this project
 - [Errors](#errors)
   - [ENOSPC when jest watch](#enospc-when-jest-watch)
+
+## Issues
+
+Here is a list of issues from some of the projects dependencies that are affecting in some way or another the development of this project.
+
+### tslint - tsfmt conflict
+
+tslint has a rule for [checking the alignment of function arguments](https://palantir.github.io/tslint/rules/align/), but tsfmt seems to have a bug that doesn't honor that rule for aligment: https://github.com/Microsoft/TypeScript/issues/11629
+
+### tslint and tsconfig that extends another tsconfig
+
+we had to add a pre-task to `yarn lint` in order to create a temporary tsconfig file that doesn't use extends because of this issue: https://github.com/palantir/tslint/issues/2673
 
 ## Errors
 
