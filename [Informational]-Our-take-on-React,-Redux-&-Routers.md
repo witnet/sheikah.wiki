@@ -1,4 +1,4 @@
-After days of frustrations and many hours of discussions we came up with a few conclusions on what our take on React+Redux+Router should be.
+After days of frustrations and many hours of discussions we came up with a few conclusions on what our take on React+Redux+Routers should be.
 
 #### React apps already worked pretty decently before Redux came
 React predates Redux by 2 years. A lot of solid apps were written with React way before Redux became popular or even before it was a thing at all. The idea of functional composable components is really powerful.
