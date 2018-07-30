@@ -1,7 +1,7 @@
 After days of frustrations and many hours of discussions we came up with a few conclusions on what our take on React+Redux+Routers should be.
 
 #### React apps already worked pretty decently before Redux came
-React predates Redux by 2 years. A lot of solid apps were written with React way before Redux became popular or even before it was a thing at all. The idea of functional composable components is really powerful.
+React predates Redux by 2 years. A lot of solid apps were written with React way before Redux became popular or even before it was a thing at all. The idea of functional composable components is really powerful in itself.
 
 The thing is that React isn't a framework. It won't impose any opinion on how you have to structure your app, how your components are composed or what's the role of whatever abstraction you want to build on top (containers, etc.)
 
