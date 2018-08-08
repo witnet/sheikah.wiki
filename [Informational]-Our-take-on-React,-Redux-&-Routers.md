@@ -61,7 +61,7 @@ The containers themselves can handle their internal state as they wish. However,
 
 #### The conclusion of our conclusions
 
-_[Don't drink the kool-aid][kool-aid]_. Use Redux and a router only for what they was thought for. They can interact and work together, but don't try to mix them up just because you can.
+_[Don't drink the kool-aid][kool-aid]_. Use Redux and a router only for what they were thought for. They can interact and work together, but don't try to mix them up just because you can.
 
 [soc]: https://en.wikipedia.org/wiki/Separation_of_concerns
 [MobX]: https://github.com/mobxjs/mobx
